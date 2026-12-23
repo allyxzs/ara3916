@@ -1,0 +1,10 @@
+name: ara3916
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Negotiation Scenarios — local scenario simulator for debt & negotiation with side-by-side comparison and charts (ARA 3916, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3916:
+    main: src/main.cr
